@@ -1,15 +1,10 @@
-/** @define SocialLinks */
-
-.SocialLinks {
-}
-
-.SocialLinks-list {
+.social-links-list {
   display: flex;
   gap: 40px;
   justify-content: center;
 }
 
-.SocialLinks-link {
+.social-links-link {
   display: block;
 
   &:hover {
@@ -17,7 +12,7 @@
   }
 }
 
-.SocialLinks-linkIcon {
+.social-links-link-icon {
   display: inline-block;
   vertical-align: text-bottom;
   width: 35px;

@@ -15,7 +15,7 @@ function initializeExpander() {
  */
 function toggleExpansion(button) {
   const expanderContainer = button.parentElement
-  const content = expanderContainer?.querySelector('.Expander-content')
+  const content = expanderContainer?.querySelector('.expander-content')
   const isExpanded = expanderContainer.classList.toggle('is-expanded')
 
   content.style.maxHeight = isExpanded ? `${content.scrollHeight}px` : ''

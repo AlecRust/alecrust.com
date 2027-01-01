@@ -14,11 +14,11 @@ html {
 }
 
 body {
-  background-color: var(--colorCharcoal);
+  background-color: var(--color-charcoal);
   color: #fff;
   font-family: "Titillium Web", system-ui;
-  font-size: var(--fontSize-base);
-  line-height: var(--lineHeight-base);
+  font-size: var(--font-size-base);
+  line-height: var(--line-height-base);
 }
 
 blockquote,

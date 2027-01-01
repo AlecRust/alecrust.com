@@ -3,20 +3,17 @@
 @custom-media --large-viewport (min-width: 992px);
 
 :root {
-  --fontSize-base: 17px;
-  --lineHeight-base: 1.8;
-  --lineHeight-small: 1.4;
-
-  --colorOffWhite: #f4f7fc;
-  --colorLightGray: #dbdee2;
-  --colorDarkBrown: #443633;
-  --colorCharcoal: #264653;
-  --colorCharcoalDark: #1a2a33;
-
-  --spaceBase: 10px;
-  --spaceSmall: 5px;
-  --spaceLarge: 20px;
-  --spaceXLarge: 40px;
-
-  --borderRadius: 5px;
+  --font-size-base: 17px;
+  --line-height-base: 1.8;
+  --line-height-small: 1.4;
+  --color-off-white: #f4f7fc;
+  --color-light-gray: #dbdee2;
+  --color-dark-brown: #443633;
+  --color-charcoal: #264653;
+  --color-charcoal-dark: #1a2a33;
+  --space-base: 10px;
+  --space-small: 5px;
+  --space-large: 20px;
+  --space-x-large: 40px;
+  --border-radius: 5px;
 }

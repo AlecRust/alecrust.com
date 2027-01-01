@@ -1,14 +1,12 @@
-/** @define Button */
-
-.Button {
-  background-color: var(--colorOffWhite);
-  border-radius: var(--borderRadius);
-  color: var(--colorCharcoalDark);
+.button {
+  background-color: var(--color-off-white);
+  border-radius: var(--border-radius);
+  color: var(--color-charcoal-dark);
   display: inline-block;
   padding: 5px 15px;
   text-align: center;
 
   &:hover {
-    background-color: rgba(255, 255, 255, 0.9);
+    background-color: rgb(255 255 255 / 90%);
   }
 }

@@ -34,7 +34,7 @@ test.describe('Tests', () => {
 
   test('opens gallery on image click', async ({ page }) => {
     const firstGalleryLink = page
-      .locator('#team-projects .Gallery-link')
+      .locator('#team-projects .gallery-link')
       .first()
 
     // Click the first gallery image
@@ -49,7 +49,7 @@ test.describe('Tests', () => {
 
   test('expands and collapses gallery images', async ({ page }) => {
     const expanderButton = page.locator(
-      '.Expander-button[aria-controls="team-projects"]',
+      '.expander-button[aria-controls="team-projects"]',
     )
 
     // Initial state

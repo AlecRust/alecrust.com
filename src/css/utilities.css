@@ -1,36 +1,34 @@
-/** @define utilities */
-
-.u-hiddenVisually {
-  border: 0 !important;
-  clip: rect(1px, 1px, 1px, 1px) !important;
-  height: 1px !important;
-  overflow: hidden !important;
-  padding: 0 !important;
-  position: absolute !important;
-  width: 1px !important;
+.u-hidden-visually {
+  border: 0;
+  clip-path: inset(50%);
+  height: 1px;
+  overflow: hidden;
+  padding: 0;
+  position: absolute;
+  width: 1px;
 }
 
 .u-mb {
-  margin-bottom: var(--spaceBase) !important;
+  margin-bottom: var(--space-base);
 }
 
-.u-mbS {
-  margin-bottom: var(--spaceSmall) !important;
+.u-mb-s {
+  margin-bottom: var(--space-small);
 }
 
-.u-mbL {
-  margin-bottom: var(--spaceLarge) !important;
+.u-mb-l {
+  margin-bottom: var(--space-large);
 }
 
-.u-mbXL {
-  margin-bottom: var(--spaceXLarge) !important;
+.u-mb-xl {
+  margin-bottom: var(--space-x-large);
 }
 
-.u-textCenter {
-  text-align: center !important;
+.u-text-center {
+  text-align: center;
 }
 
-.u-imageFluid {
-  height: auto !important;
-  max-width: 100% !important;
+.u-image-fluid {
+  height: auto;
+  max-width: 100%;
 }

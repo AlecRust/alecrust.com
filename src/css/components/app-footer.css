@@ -1,12 +1,10 @@
-/** @define AppFooter */
-
-.AppFooter {
-  background-color: var(--colorCharcoalDark);
-  padding: 50px var(--spaceLarge);
+.app-footer {
+  background-color: var(--color-charcoal-dark);
+  padding: 50px var(--space-large);
   text-align: center;
 }
 
-.AppFooter-link {
+.app-footer-link {
   &:hover {
     text-decoration: underline;
   }

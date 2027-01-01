@@ -1,10 +1,8 @@
-/** @define Container */
-
 :root {
-  --Container-maxWidth: 1420px;
+  --container-max-width: 1420px;
 }
 
-.Container {
+.container {
   margin-left: auto;
   margin-right: auto;
   padding-left: 20px;

@@ -1,11 +1,4 @@
-/** @define Expander */
-
-.Expander {
-  &.is-expanded {
-  }
-}
-
-.Expander-content {
+.expander-content {
   overflow-y: hidden;
   position: relative;
   transition: max-height 0.8s ease-in-out;
@@ -14,7 +7,7 @@
     background-image: linear-gradient(
       to bottom,
       transparent 0%,
-      var(--colorCharcoal) 100%
+      var(--color-charcoal) 100%
     );
     bottom: 0;
     content: "";
@@ -26,10 +19,10 @@
   }
 }
 
-.Expander-button {
+.expander-button {
   background-color: transparent;
   border: 0;
-  border-radius: var(--borderRadius);
+  border-radius: var(--border-radius);
   color: #fff;
   cursor: pointer;
   padding: 20px;
@@ -39,23 +32,15 @@
     background-image: linear-gradient(
       to bottom,
       transparent 0%,
-      rgba(0, 0, 0, 0.1) 100%
+      rgb(0 0 0 / 10%) 100%
     );
   }
 }
 
-/* stylelint-disable */
-
-.js {
-  & .Expander-content {
-    max-height: 700px;
-  }
+.js .expander-content {
+  max-height: 700px;
 }
 
-.no-js {
-  & .Expander-button {
-    display: none;
-  }
+.no-js .expander-button {
+  display: none;
 }
-
-/* stylelint-enable */

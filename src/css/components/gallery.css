@@ -1,38 +1,36 @@
-/** @define Gallery */
-
 :root {
-  --Gallery-gap: 20px;
+  --gallery-gap: 20px;
 
   @media (--medium-viewport) {
-    --Gallery-gap: 30px;
+    --gallery-gap: 30px;
   }
 }
 
-.Gallery {
+.gallery {
   column-count: 2;
   counter-reset: grid;
-  gap: var(--Gallery-gap);
+  gap: var(--gallery-gap);
 
   @media (--small-viewport) {
     column-count: 3;
   }
 }
 
-.Gallery-item {
+.gallery-item {
   break-inside: avoid;
 
-  & + .Gallery-item {
-    margin-top: var(--Gallery-gap);
+  & + .gallery-item {
+    margin-top: var(--gallery-gap);
   }
 }
 
-.Gallery-link {
-  border-radius: var(--borderRadius);
+.gallery-link {
+  border-radius: var(--border-radius);
   display: block;
   overflow: hidden;
 }
 
-.Gallery-image {
+.gallery-image {
   height: auto;
   width: 100%;
 }

@@ -1,6 +1,4 @@
-/** @define ButtonGroup */
-
-.ButtonGroup {
+.button-group {
   display: flex;
   gap: 20px;
   justify-content: center;

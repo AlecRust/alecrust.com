@@ -1,6 +1,4 @@
-/** @define Cards */
-
-.Cards {
+.cards {
   @media (--medium-viewport) {
     display: grid;
     gap: 30px;
@@ -8,15 +6,15 @@
   }
 }
 
-.Cards-item {
-  background-color: var(--colorOffWhite);
-  border-radius: var(--borderRadius);
+.cards-item {
+  background-color: var(--color-off-white);
+  border-radius: var(--border-radius);
   display: flex;
-  margin-bottom: var(--spaceLarge);
+  margin-bottom: var(--space-large);
   position: relative;
 
   &:hover {
-    background-color: rgba(255, 255, 255, 0.9);
+    background-color: rgb(255 255 255 / 90%);
   }
 
   @media (--medium-viewport) {
@@ -24,34 +22,34 @@
   }
 }
 
-.Cards-link {
+.cards-link {
   align-items: center;
-  color: var(--colorCharcoalDark);
+  color: var(--color-charcoal-dark);
   display: flex;
   flex: 1;
   gap: 13px;
   padding: 12px 15px;
 }
 
-.Cards-image {
-  border-radius: var(--borderRadius);
+.cards-image {
+  border-radius: var(--border-radius);
 }
 
-.Cards-content {
-  line-height: var(--lineHeight-small);
+.cards-content {
+  line-height: var(--line-height-small);
 }
 
-.Cards-title {
+.cards-title {
   font-size: 18px;
   font-weight: 600;
   margin-bottom: 3px;
 }
 
-.Cards-description {
+.cards-description {
   font-size: 15px;
 }
 
-.Cards-linkIcon {
+.cards-link-icon {
   color: #777;
   height: auto;
   position: absolute;
