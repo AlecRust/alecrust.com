@@ -1,5 +1,11 @@
 [
   {
+    "name": "PuzPal",
+    "description": "iPhone and iPad app that helps you find where jigsaw pieces fit.",
+    "url": "https://puzpal.com/",
+    "filename": "puzpal-logo.png"
+  },
+  {
     "name": "Tide Cycle",
     "description": "iOS and Android app for quickly checking the local tide state for your location.",
     "url": "https://www.tidecycle.app/",
@@ -10,12 +16,6 @@
     "description": "WordPress plugin that \"protects\" embedded videos with an overlay.",
     "url": "https://protected-video.alecrust.com/",
     "filename": "protected-video-logo.png"
-  },
-  {
-    "name": "PuzPal",
-    "description": "iPhone and iPad app that helps you find where jigsaw pieces fit.",
-    "url": "https://puzpal.com/",
-    "filename": "puzpal-logo.png"
   },
   {
     "name": "BrevWoo",

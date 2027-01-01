@@ -250,5 +250,11 @@
     "filename": "tide-cycle.png",
     "type": "independent",
     "year": 2024
+  },
+  {
+    "name": "PuzPal",
+    "filename": "puzpal.png",
+    "type": "independent",
+    "year": 2026
   }
 ]
